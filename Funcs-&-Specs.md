@@ -23,6 +23,8 @@ To be able to fully use the application user needs to be registered.
 * Data storage: Amazon RDS
 * Authentication: Amazon Cognito (most likely)
 
+![Project diagram](https://drive.google.com/open?id=1SotIE8OcogeeZpWqTtDw7X-qtx0fR5cU)
+
 
 
 
